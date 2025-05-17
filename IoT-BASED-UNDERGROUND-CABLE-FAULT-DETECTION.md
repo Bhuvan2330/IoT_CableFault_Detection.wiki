@@ -1,6 +1,5 @@
 
-#
-ABSTRACT:
+# ABSTRACT:
      Our proposed “Underground cable fault detector” finds the wide variety of faults occurring in underground cables due to underground conditions, short circuits, wear and tear, rodents etc. Also detecting fault source is difficult and entire line should be taken out from the ground to check entire line and fix faults. So here, we proposed an intended to detect the location of fault in underground cable lines from the base station in IoT using Arduino Nano and Raspberry Pi PICO. The cable fault detection over IOT that detects the exact fault position makes repairing work very easy. The repairmen know exactly which part has fault and only that area is to be taken out to detect the fault source. This saves a lot of time, money and efforts and also allows to service underground cables faster. We have used IOT technology that allows the authorities to monitor and check faults over internet. The system detects fault with the help of potential divider network laid across the cable. Whenever a fault gets created at a point shorting two lines together, a specific voltage gets generated as per the resistors network combination. This voltage is sensed by the Arduino Nano and is updated to the user via internet. The information conveyed to the user is the distance to which that voltage corresponds to. The Arduino retrieves the fault line data and displays over LCD display, also it transfers a fault information containing notification message over network which receive by respective user.
 
 
